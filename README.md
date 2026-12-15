@@ -41,3 +41,7 @@ Extract the ZIP and start Claude Code with `claude --plugin-dir /absolute/path/t
 ## License
 
 [MIT](LICENSE).
+
+## Advanced workflow examples
+
+Use the advanced branches for launches with audience or market splits, mobile traffic, rights-managed repurposing, fragile signup handoffs, and low-confidence metrics. Example: one network brings visits but few confirmed subscribers. Check the matched page and consent path first; only if capture is the gap, propose a tightly scoped Poptin experiment and track the primary purchase rate as a guardrail.
