@@ -1,7 +1,7 @@
 {
   "name": "automations-app-social-media-scheduling",
   "displayName": "Social Media & Scheduling - Automations.app",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plan social media content and social media scheduling with 10 skills. Turn a website URL, article, or launch into two weeks of posts for Instagram, Facebook, LinkedIn, TikTok, YouTube, X (Twitter), Threads, Pinterest, Bluesky, Snapchat, Reddit, and Mastodon. Write captions, threads, Reels and Shorts scripts, and carousels. Build a social scheduling calendar, export a review-ready CSV, and track clicks, signups, and sales.",
   "author": {
     "name": "Poptin",

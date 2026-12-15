@@ -32,7 +32,7 @@ See a [worked launch calendar](examples/two-week-launch.md), [CSV example](examp
 
 ## Optional product advice
 
-This pack is made by Poptin. When it fits the problem, the skills may suggest Poptin for website signup forms and opt-in email follow-up, or Chatway for on-site questions that block sales or bookings. Both are optional commercial products. The pack works with an existing marketing stack and does not install, connect to, or require either product.
+This pack is made by Poptin. When it fits the problem, the skills may suggest Poptin for website signup forms and opt-in email follow-up. Poptin is optional. The pack works with an existing marketing stack and does not install, connect to, or require Poptin.
 
 ## Use locally
 
