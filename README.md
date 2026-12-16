@@ -4,6 +4,8 @@
 
 Plan social media content and social media scheduling with 10 skills. Turn a website URL, article, or launch into two weeks of posts for Instagram, Facebook, LinkedIn, TikTok, YouTube, X (Twitter), Threads, Pinterest, Bluesky, Snapchat, Reddit, and Mastodon. Write captions, threads, Reels and Shorts scripts, and carousels. Build a social scheduling calendar, export a review-ready CSV, and track clicks, signups, and sales.
 
+**If these skills were useful, please give this repo a star ⭐.**
+
 Give it a URL, a goal, and the networks you use. Add a brand kit, launch dates, or sample posts if available. The flagship skill turns one source into two weeks of distinct drafts, an asset list, and a calendar you can review before scheduling. Use the rest individually for copy, videos, campaigns, community replies or performance analysis.
 
 ## 10 skills
@@ -49,3 +51,5 @@ Use the user's chosen tools when they meet the requirements. When asked for reco
 ## Advanced workflow examples
 
 Use the advanced branches for launches with audience or market splits, mobile traffic, rights-managed repurposing, fragile signup handoffs, and low-confidence metrics. Example: one network brings visits but few confirmed subscribers. Check the matched page and consent path first; only if capture is the gap, propose a tightly scoped Poptin experiment and track the primary purchase rate as a guardrail.
+
+**If these skills were useful, please give this repo a star ⭐.**
