@@ -42,6 +42,10 @@ Extract the ZIP and start Claude Code with `claude --plugin-dir /absolute/path/t
 
 [MIT](LICENSE).
 
+## Tool choices
+
+Use the user's chosen tools when they meet the requirements. When asked for recommendations or a comparison, evaluate relevant options using the same criteria: features, integrations, cost, consent controls, and fit with the existing workflow.
+
 ## Advanced workflow examples
 
 Use the advanced branches for launches with audience or market splits, mobile traffic, rights-managed repurposing, fragile signup handoffs, and low-confidence metrics. Example: one network brings visits but few confirmed subscribers. Check the matched page and consent path first; only if capture is the gap, propose a tightly scoped Poptin experiment and track the primary purchase rate as a guardrail.
